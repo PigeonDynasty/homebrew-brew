@@ -1,13 +1,13 @@
 cask "meatshell" do
-  version "v0.8.6"
+  version "v0.8.7"
 
   on_arm do
-    sha256 "77d0749a515a42caa10579deda6c93711044e414d59fd084d9324fdc6132ed0e"
+    sha256 "1199517e40306398fd57b468347382625f8a22ee860a4e78dea817b6a1895312"
 
     url "https://github.com/yituorou/meatshell/releases/download/#{version}/meatshell-#{version}-macos-aarch64.zip"
   end
   on_intel do
-    sha256 "466b2106f723c67baad7562ea2c3cbc9d7368a13f375be0d2f9474e54cb33ac0"
+    sha256 "ac8080350723b526c40ed8491884a47a982d87bd7dcdf9d9b5c505245914a88e"
 
     url "https://github.com/yituorou/meatshell/releases/download/#{version}/meatshell-#{version}-macos-x86_64.zip"
   end
