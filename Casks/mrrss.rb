@@ -1,7 +1,7 @@
 cask "mrrss" do
   on_macos do
-  version "v1.4.2"
-  sha256 "3be962a7b2489e8a5026663ad1d5308a6bc3f9ceb05e9a927dd2e2b434ee7f46"
+  version "v1.4.3"
+  sha256 "bc44d0c543ee7cb7ddfe46a6aef74e22ae3d39ca47bdeead4ac74447b7725a21"
 
     clean_version = version.sub(/^v/, "")
     url "https://github.com/WCY-dt/MrRSS/releases/download/#{version}/MrRSS-#{clean_version}-darwin-universal.dmg"
