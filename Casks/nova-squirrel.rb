@@ -1,6 +1,6 @@
 cask "nova-squirrel" do
-  version "1.0.5.5"
-  sha256 "51a6685a46e1432b6b886dcedc8cfaa1dc30fd891c4242b2ae68dc135e231ed3"
+  version "1.0.6"
+  sha256 "bdb3a63be4065b761585760b6ed04f8ad0a918ad503fe31f2625d1b584faa224"
 
   url "https://github.com/nova-ime/nova-macos/releases/download/v#{version}/Nova-#{version}.pkg"
   name "Nova 星语"
