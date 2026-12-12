@@ -1,13 +1,13 @@
 cask "baka" do
-  version "5.2.5+261113"
+  version "5.3.0+261211"
 
   on_arm do
-    sha256 "21649e1e7fc3c6fe9903803c3e7f4e8aae43a0ff4593238780f71765200a7163"
+    sha256 "d532db7b8dd4e6bd8d4490e7f18c3f75e31f745c7e619e49ede6359d4a16a51c"
 
     url "https://github.com/AniBakaBaka/AniBaka/releases/download/#{version}/baka-#{version}-macos-arm64.dmg"
   end
   on_intel do
-    sha256 "c2c1316d1cbcfdf4e885bd2bd40ab2c05f62e43c8b6ac33e8f1d88b6f2143f7c"
+    sha256 "406e61a5fd17725567bd75eb1a4abf94fcb0bb1e851cebe563a5902d2dccc592"
 
     url "https://github.com/AniBakaBaka/AniBaka/releases/download/#{version}/baka-#{version}-macos-x86_64.dmg"
   end
