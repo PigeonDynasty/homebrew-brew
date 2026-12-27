@@ -1,9 +1,8 @@
 cask "usque-app" do
   arch arm: "arm64", intel: "x86_64"
-
-  version "0.4.0"
-  sha256 arm:   "8137344dde0a2a433480a3a72906736ec93f84707aeff4a92c2a266ddb764392",
-         intel: "73968b13e9c1e02d4a0c4cc1aff36e952a715b122a13a2db253adda5409168c9"
+  version "0.4.1"
+  sha256 arm:   "10ebeec3f93ff84e8b2591be9dab7a743b16049538f35948f179fefe0f82647c",
+         intel: "c0ff13cbe3ffe7688f851882a0e56a36675e38c0590227e58d168a88040ddf12"
 
   url "https://github.com/GeorgeXie2333/usque-app/releases/download/v#{version}/usque-v#{version}-macos-#{arch}.dmg"
   name "Usque"
