@@ -12,12 +12,12 @@ class Rozi < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/tui-lipan/rozi/releases/download/v0.5.1/rozi-0.5.1-aarch64-apple-darwin.tar.gz"
-      sha256 "ae1f5ed86eb06cfcef6b5f3b366df7fb7a4d24e7df478a5e1044d5d65b55bfa8"
+      url "https://github.com/tui-lipan/rozi/releases/download/v0.5.2/rozi-0.5.2-aarch64-apple-darwin.tar.gz"
+      sha256 "ec165f8d05a12de49888a8aa45aff62f4078deb50597f55a60f7c5ff6fe6fbf3"
     end
     on_intel do
-      url "https://github.com/tui-lipan/rozi/releases/download/v0.5.1/rozi-0.5.1-x86_64-apple-darwin.tar.gz"
-      sha256 "2959524de4c7c1ba6f3f16d36bd71d4ea2ad7c77c6a925f7f68893a3da476462"
+      url "https://github.com/tui-lipan/rozi/releases/download/v0.5.2/rozi-0.5.2-x86_64-apple-darwin.tar.gz"
+      sha256 "64bb9fe25114303611ee964598f1f14350edf8e7b85784c477253981c3865ef0"
     end
   end
 
