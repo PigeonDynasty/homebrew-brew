@@ -1,6 +1,6 @@
 cask "thufur" do
-  version "1.0.0"
-  sha256 "cd807f5cb26732017887241580cffbafa398813b6d97588bfe522fded30b292f"
+  version "1.0.1"
+  sha256 "48fbd7a7a92c669f5a2371180218427819174d7f3bbdeee258fef17ed9c7a7f6"
 
   url "https://github.com/zhs852/thufur/releases/download/v#{version}/Thufur-#{version}.dmg"
   name "Thufur"
